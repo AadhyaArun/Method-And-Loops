@@ -1,0 +1,20 @@
+<html>
+<body>
+    <h2>Random Numbers, Date, and Rounded Random Number</h2>
+    <p id="output"></p>
+    <script>
+        let text = "";
+        let count = 0;
+        while (count < 5) {
+            let randomNum = Math.random();
+            text += "<br>Random number " + (count + 1) + ": " + randomNum;
+            count++;
+        }
+        let currentDate = new Date();
+        text += "<br><br>Current Date: " + currentDate; 
+        let randomInt = Math.round(Math.random() * 100);
+        text += "<br>Rounded Random Number (1-100): " + randomInt;
+        document.getElementById("output").innerHTML = text;
+    </script>
+</body>
+</html>
